@@ -1,0 +1,19 @@
+{
+  "urutan": 2,
+  "tajuk": "Kitab Iman",
+  "tajuk_arab": "كتاب الإيمان",
+  "penerangan": "",
+  "kuliah_url": "",
+  "kuliah_label": "",
+  "ebooks": [
+    {
+      "tajuk": "Muqaddimah",
+      "subtajuk": "Hakikat Iman, Islam & Perbahasan Firqah",
+      "ringkasan": "",
+      "pdf": "/uploads/Muqaddimah Kitab Iman Shahih Bukhari.pdf",
+      "youtube": "",
+      "kulit": "/uploads/1000341750.png",
+      "terbit": true
+    }
+  ]
+}
